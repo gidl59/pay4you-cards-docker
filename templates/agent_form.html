@@ -1,0 +1,9 @@
+{% extends "base.html" %}{% block title %}Agente{% endblock %}{% block content %}
+<h2>{{ 'Modifica' if agent else 'Nuovo' }} agente</h2><form method='post'>
+<label>Slug</label><input name='slug' value='{{ agent.slug if agent else "" }}' required>
+<label>Nome completo</label><input name='name' value='{{ agent.name if agent else "" }}' required>
+<label>Ruolo</label><input name='role' value='{{ agent.role if agent else "" }}'>
+<label>Telefono mobile</label><input name='phone_mobile' value='{{ agent.phone_mobile if agent else "" }}'>
+<label>Telefono ufficio</label><input name='phone_office' value='{{ agent.phone_office if agent else "" }}'>
+<label>Email</label><input name='email' value='{{ agent.email if agent else "" }}'>
+<label>Website</label><input name='website' value='{{ agent.website if agent else "" }}'><button type='submit'>Salva</button></form>{% endblock %}
